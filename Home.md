@@ -28,14 +28,14 @@ Minimal API – Just provide the search space and a test function
 Armonik Integration – Uses Armonik to manage computation efficiently
 
 📦 Installation
+
 `git clone https://github.com/<your-username>/lockcell.git`
 `cd lockcell`
 # Follow installation instructions here
 
 ⚡ Quick Usage Example
 
-`
-from lockcell import Lockcell, TestConfig, Status
+`from lockcell import Lockcell, TestConfig, Status
 
     config = TestConfig(
         N=2**7,
